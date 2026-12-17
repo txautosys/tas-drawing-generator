@@ -1,43 +1,56 @@
-# TAS Drawing Generator — what is on this drive
+# TAS Drawing Generator
 
-For the agent (Claude Code) setting this up, and for the person who handed it over.
+A Texas Automation Systems tool, worked through Claude Code, that takes a control panel from a few lines of
+"what we know" to a quote BOM with a layout that fits, and later to a full drawing package in the TAS format.
+No AutoCAD: the output is PDF packages and Excel BOMs.
 
-## What it is
+**A prototype.** It does BOMs and layouts well enough to quote from, and some drawing work in one command; it is
+not production software. The agent working with it is expected to adapt it and make it better (`AGENTS.md`).
 
-`TAS Drawing Generator 2026-12-04.zip` is a **prototype** tool from Texas Automation Systems for one task: **panel
-BOMs and layouts**. From a few lines about a control panel (point counts, controller, comms, power, HMI) it
-completes the BOM, lays every part out on a backplane, picks the enclosure it fits in, and writes a quote package
-PDF plus a simple BOM workbook for inside sales to price. For Rockwell 5069 and Micro800 panels it can also draw the
-full wiring package from an I/O list, and it can QC any package PDF.
+**Asking for a panel:** name the kind of panel or an example to start from, in your own words ("another RIO
+panel on 5069 I/O with a DA30 like we used for JH"). The agent finds the example, shows you what it is starting
+from, and interviews you one question at a time about what changes before it builds the BOM and layout.
 
-It is a work in progress, not production software. Quoting (pricing, worksheets, proposals) is not part of it.
-The agent using it is expected to adapt it and improve it; known gaps are listed inside.
+**First time:** open Claude Code in this folder and say *"set this up on my laptop"*. The agent follows
+`SETUP.md` (about 5 minutes) and builds the demo panel to prove it works.
 
-## What the zip contains
+## What it does
 
-| Folder or file | What it is |
-|---|---|
-| `README.md` | What the tool does and its limits, in one page |
-| `SETUP.md` | Getting it running on a Windows laptop, step by step, with the expected results |
-| `AGENTS.md`, `CLAUDE.md` | How an agent works here; read "This copy is a prototype, and it is yours" first |
-| `GROUNDING.md` | What the tool is for and the principles to keep |
-| `PROGRESS.md` | What works today, what is open, the known gaps |
-| `.claude\` | Three skills (`panel-interview`: starts every new panel; `panel-drawings`: the workflow; `maker-spec`) and two agents (`layout-qc`, `part-fetcher`) that Claude Code loads by itself |
-| `generator\` | The Python scripts that measure, check and draw |
-| `standards\`, `feedback\` | TAS's layout and drawing rules (LAY-, DRW-) and every correction behind them |
-| `Library\` | The part library: footprints from maker and TAS CAD drawings, stock enclosures, terminal pinouts |
-| `examples\` | Worked panels with their workbooks (and, for Waste Connections, the hand-drawn TAS packages) |
-| `tests\` | Golden tests: every example rebuilt and compared |
+| Stage | You give it | You get |
+|---|---|---|
+| 1. Quote | The panel in plain words or a pasted BOM: point counts, controller, comms, power, HMI, door devices, the decisions you already made | A completed BOM (the lines a TAS designer would add round the major parts), every part laid out on a backplane, the smallest stock enclosure it fits with spare, and a quote package PDF: cover, contents, BOM, enclosure (with holes and hubs), subpanel layout, rack. A `BOM.xlsx` for inside sales to price. |
+| 2. I/O list | The controls engineers' I/O list (`templates\IO List.xlsx`) | Every point on a card and channel, kept stable across re-imports |
+| 3. Package | The approved layout plus the I/O | The full drawing package: power distribution, terminal strips, I/O wiring, RS-485, BOM, with an electrical rule check (ERC) and a QC pass against TAS's standards |
+| 4. Review | Any package PDF, generated or drawn by hand | A QC report; a comparison against a human-drawn package; a BOM read back out of a PDF |
 
-## Steps
+What it knows:
+- **Standards** (`standards\`): how TAS lays out and draws, as numbered rules (LAY-, DRW-) learned from TAS's own
+  packages, with the source of each, plus hazardous-area (C1D2) rules, panel archetypes and typical circuits.
+- **Part library** (`Library\`): a few hundred parts with their real footprints from maker and TAS CAD drawings
+  (Rockwell, Siemens, Phoenix Contact, Hoffman, Saginaw, Red Lion, Moxa, PULS and more), stock enclosure and
+  backplane pairs, terminal pinouts, and the BOM of every sample job.
+- **Corrections** (`feedback\log.md`): every reviewer correction and the standard it changed.
 
-1. Copy the zip to the laptop and unzip it to a **short path**, for example `C:\TAS\`, giving
-   `C:\TAS\TAS Drawing Generator\`. Some file names are long; a deep folder breaks Windows' 260-character limit.
-2. Open Claude Code in that folder and say: **"set this up on my laptop"**. The agent follows `SETUP.md`: Python
-   3.12+, a local environment, the demo panel, the test suite. About 15 minutes including the tests.
-3. Then ask for a panel the way you would ask a designer: the kind of panel, or an example or past job to start
-   from, and what is different ("another RIO panel on 5069 I/O with a DA30 like we used for JH"). The agent
-   shows what it is starting from and interviews you, one question at a time, before it builds the BOM and layout.
+Panels it has done: Rockwell 5069 CompactLogix and Micro800 PLC panels, remote I/O panels (including Moxa ioLogik
+data boxes), drive panels, starters, junction boxes, Siemens and other makes from a customer's design. Worked
+examples are in `examples\`.
 
-Needs: Windows 10 or 11, Python 3.12 or later, Claude Code. No GitHub account, server or internet service.
-Optional: the Claude in Chrome extension and the Microsoft 365 connector, for finding part drawings automatically.
+## What it needs from you
+
+- Decisions, not guesses: a part that is not in the library is a question for you, and the agent will ask.
+- Review: every layout is checked by a second agent (`layout-qc`) and then by you or the CAD department.
+- Excel closed on a workbook while a command writes it.
+
+## Limits today
+
+- Windows only. Packages are PDF, not editable CAD.
+- The web app in `server\` is parked; the tool runs in Claude Code.
+- Finding a part's CAD drawing automatically needs the Claude in Chrome extension, and for TAS's CAD library the
+  Microsoft 365 connector. Without them, download the drawing and the agent adds it.
+- The sample PDF packages the standards were measured from are not included; their notes are (`Samples\notes\`).
+
+## Where to read more
+
+`AGENTS.md` how an agent works here · `GROUNDING.md` purpose and principles · `PROGRESS.md` what works and what
+is open · `REFERENCE.md` the code, library and workbook format · `.claude\skills\panel-drawings\SKILL.md` the
+workflow.

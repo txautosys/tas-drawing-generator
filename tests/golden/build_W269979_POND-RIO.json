@@ -1,0 +1,63 @@
+{
+ "exit": 0,
+ "output": [
+  "POND-RIO: 19 sheets -> examples/Waste Connections/JED/Drawings/GEN-W269979 - Waste Connections - JED Leachate Treatment FAC - POND RIO.pdf",
+  "examples/Waste Connections/JED/Drawings/POND-RIO BOM.xlsx: 35 lines",
+  "POND-RIO (GEN-W269979 - Waste Connections - JED Leachate Treatment FAC - POND RIO.pdf): ERC READY",
+  "POND-RIO (GEN-W269979 - Waste Connections - JED Leachate Treatment FAC - POND RIO.pdf): QC PASS, 0 errors, 0 warnings"
+ ],
+ "packages": {
+  "GEN-W269979 - Waste Connections - JED Leachate Treatment FAC - POND RIO.pdf": {
+   "embedded": {
+    "balloon-map.json": "53f6d5fbf6df3a47"
+   },
+   "pages": [
+    "bd378af8302b9de4",
+    "92c8dd5ed236555c",
+    "cf8c1250c6ff1f7b",
+    "158207f165da1ca1",
+    "28a9f8e4c1f219c5",
+    "1fb7f485ef848b80",
+    "5c9edf35ea6f89cd",
+    "eba21b0762c74c6e",
+    "1c30716a75dac39f",
+    "d64b581e6dd97117",
+    "a805b8d57c01580e",
+    "95b772feeb955fdb",
+    "18075e7a8cd890bf",
+    "cde96d7fc82ae098",
+    "867269d45ed05e40",
+    "395157535037e75e",
+    "ee6c7326f82633db",
+    "774f9aa1f2a037e7",
+    "4270be2ec0aeb172"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W269979",
+   "POND-RIO",
+   "POND RIO",
+   "WASTE CONNECTIONS",
+   "JED LEACHATE TREATMENT FAC",
+   "RIO",
+   "16",
+   "16",
+   "8",
+   "8",
+   "4",
+   "CSD363012",
+   "CP3630",
+   "29",
+   "package",
+   "ERC READY, QC PASS",
+   "examples/Waste Connections/JED/Drawings/W269979 JED.xlsx",
+   "2026-11-09"
+  ]
+ ],
+ "workbook": {
+  "BOM": "59883bf2392e358a",
+  "Derived": "b9e440c098ffaea6"
+ }
+}

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Knowledge{% endblock %}
+{% block body %}
+<h1>Knowledge</h1>
+{% if done %}<p class="ok">{{ done }}</p>{% endif %}
+{% if failed %}<p class="error">{{ failed }}</p>{% endif %}
+
+<h2>In the database</h2>
+<table class="counts"><tbody>
+  {% for name, n in counts.items() %}<tr><th>{{ name }}</th><td class="num">{{ n }}</td></tr>{% endfor %}
+</tbody></table>
+
+<h2>Reload from the workbooks</h2>
+{% if config.editable %}
+<p class="note">The database is the master copy of the library; it is not reloaded from the workbooks.</p>
+{% else %}
+<form method="post" action="/admin/reload">
+  <p>Replaces the library with the workbooks in the library folder. Prices are kept.</p>
+  <button type="submit">Reload from the workbooks</button>
+</form>
+{% endif %}
+
+<h2>Download the knowledge file</h2>
+<p><a class="button" href="/admin/knowledge.zip">Download the knowledge file</a></p>
+
+<h2>Load a knowledge file</h2>
+<form method="post" action="/admin/import" enctype="multipart/form-data">
+  <p><input type="file" name="file" accept=".zip" required></p>
+  <p><label><input type="checkbox" name="confirm" value="yes"> Replace the library and the prices with this file</label></p>
+  <button type="submit">Load the file</button>
+</form>
+{% endblock %}

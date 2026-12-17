@@ -1,0 +1,18 @@
+{
+ "title": "Rainmaker Drive Panel",
+ "heading": "Rainmaker V3 Drive Panel",
+ "line": "SteelMation (Doerfer) · Rainmaker V3 · W268709 · pinned to the TAS as-built",
+ "rev": "rev 2, 18 Nov 2026",
+ "calls": [
+  "<b>Drive clearance.</b> As built, the 30HP drives have 0.5 in above and below where Fuji asks 3.9 in. The 20HP drives have 0.8 in above and 2.1 in below, and VFD4 sits 0.2 in from its motor terminals where Fuji asks 0.39. The shop built it this way and it runs. The quote check flags it and reads NOT READY until you accept the as-built spacing for the reorder.",
+  "<b>30HP replacement.</b> The FRN030F1S-4U is drawn 9.84 wide and about 15.4 in tall on the as-built, the same outline as the MEGA G2 FRN0045G2S-4GU (9.84 x 15.75 in). The G2 drops into the same spot, and the enclosure stays. Fuji's cross-reference prints 10.20 in for every Eco from 1 to 40HP in one cell, which is where rev 1's 10.20 came from. The mounting holes have not been compared yet."
+ ],
+ "changed": [
+  "<b>Pinned to TAS W268709 rev B, sheet 8:</b> all 13 ducts, including the six in the drive section (1.5X2 under the 30HP, 2X4 over and 1.5X2 under the 20HP, 1.5X2 down the left, 2X4 at the foot, 2X4 between the motor rails), the five rails, the drives, DISC1, PDB2, the lug and the ground bar, and the leaders on the right.",
+  "<b>Motor terminals</b> (UT 35, three plus PE per motor) on two short rails beside the 20HP drives, as built.",
+  "<b>Added from the as-built BOM:</b> GBK10 ground bar, LAMA1/014L ground lug, ATEMNOF thermostat, four F1.5X2WH6 ducts.",
+  "<b>Corrected:</b> rev 1 said the FRN030F1S-4U is 10.20 in tall and that the replacement needs a larger enclosure. Neither holds.",
+  "<b>Still drawn as boxes:</b> the drives, the disconnect, PDB2, the breakers, the supply and the surge protector, which have no maker drawing in the library yet."
+ ],
+ "files": "C:\\tas\\Tools\\Drawing Generator\\examples\\Dorfer\\Rainmaker Drive Panel\\Drawings"
+}

@@ -1,0 +1,49 @@
+{
+ "exit": 0,
+ "output": [
+  "PLC: 6 sheets -> examples/Stage 1 Demo/Drawings/GEN-TAS-W000000-PLCPNL QUOTE.pdf",
+  "examples/Stage 1 Demo/Drawings/PLC BOM.xlsx: 31 lines",
+  "PLC: quote READY"
+ ],
+ "packages": {
+  "GEN-TAS-W000000-PLCPNL QUOTE.pdf": {
+   "embedded": {
+    "balloon-map.json": "b1b0d05266d97c3e"
+   },
+   "pages": [
+    "72e31fd6ff86c35d",
+    "e14e9f39e2e62b01",
+    "3cc8eb09dac53da6",
+    "8fb1d6a4191827ba",
+    "b96c302f167422f7",
+    "199a0ccd1ee6f0f4"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W000000",
+   "PLC",
+   "MAIN CONTROL PANEL",
+   "DEMO CUSTOMER",
+   "DEMO SITE",
+   "PLC",
+   "16",
+   "32",
+   "16",
+   "8",
+   "6",
+   "CSD363612",
+   "CP3636",
+   "32",
+   "quote",
+   "quote READY",
+   "examples/Stage 1 Demo/Drawings/W000000 Demo.xlsx",
+   ""
+  ]
+ ],
+ "workbook": {
+  "BOM": "a1e39c96749674eb",
+  "Derived": "536f8af4a2af74b3"
+ }
+}

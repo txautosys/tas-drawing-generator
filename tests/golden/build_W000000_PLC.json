@@ -1,0 +1,67 @@
+{
+ "exit": 0,
+ "output": [
+  "PLC: 23 sheets -> examples/Stage 1 Demo/Drawings/GEN-TAS-W000000-PLCPNL.pdf",
+  "examples/Stage 1 Demo/Drawings/PLC BOM.xlsx: 31 lines",
+  "PLC (GEN-TAS-W000000-PLCPNL.pdf): ERC READY",
+  "PLC (GEN-TAS-W000000-PLCPNL.pdf): QC PASS, 0 errors, 0 warnings"
+ ],
+ "packages": {
+  "GEN-TAS-W000000-PLCPNL.pdf": {
+   "embedded": {
+    "balloon-map.json": "1cd1b003a5e8b690"
+   },
+   "pages": [
+    "b72e6d3013d0c59d",
+    "cdb4293dd64a2581",
+    "d04c12412643d89e",
+    "814941d2d88641bc",
+    "2fcbed2e1895d1c3",
+    "6e054385660b617a",
+    "58db30871cb8e4f0",
+    "529b2aa6156daf3e",
+    "45558829092fdfc3",
+    "32abd8a22ac7fd7e",
+    "2c42ff0fe1a8ae6d",
+    "69c8e2348dbff860",
+    "963bb89d2a450c13",
+    "35ef5416e0f8c929",
+    "950ca1bdc2d01e8c",
+    "2b028219ec61b664",
+    "ac029f144b65407a",
+    "de1f940664f1193e",
+    "2a381a4c881c9159",
+    "f9b08fa917a40b32",
+    "5d40dbdda3f17f99",
+    "583d328e1e30f5b2",
+    "0f6b8b5a20d25588"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W000000",
+   "PLC",
+   "MAIN CONTROL PANEL",
+   "DEMO CUSTOMER",
+   "DEMO SITE",
+   "PLC",
+   "16",
+   "32",
+   "16",
+   "8",
+   "6",
+   "CSD363612",
+   "CP3636",
+   "32",
+   "package",
+   "ERC READY, QC PASS",
+   "examples/Stage 1 Demo/Drawings/W000000 Demo.xlsx",
+   ""
+  ]
+ ],
+ "workbook": {
+  "BOM": "a1e39c96749674eb",
+  "Derived": "536f8af4a2af74b3"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "exit": 1,
+ "output": [
+  "TF-RIO: no clear space for balloon(s) 10 on the SUB sheet",
+  "TF-RIO: 40 sheets -> examples/Waste Connections/HOFL/Drawings/GEN-W258138 - Waste Connections - HOFL Automation - Heart of Florida - TANK FARM RIO.pdf",
+  "examples/Waste Connections/HOFL/Drawings/TF-RIO BOM.xlsx: 31 lines",
+  "TF-RIO (GEN-W258138 - Waste Connections - HOFL Automation - Heart of Florida - TANK FARM RIO.pdf): ERC READY",
+  "TF-RIO (GEN-W258138 - Waste Connections - HOFL Automation - Heart of Florida - TANK FARM RIO.pdf): QC FAIL, 1 errors, 0 warnings",
+  "  - ERROR DRW-022 SUB balloon 10 at (729, 101) is not level with its part, the nearest part is item 32"
+ ],
+ "packages": {
+  "GEN-W258138 - Waste Connections - HOFL Automation - Heart of Florida - TANK FARM RIO.pdf": {
+   "embedded": {
+    "balloon-map.json": "8904b0e564cfc1b0"
+   },
+   "pages": [
+    "24bf80ef453982c7",
+    "2c9bef6d2239055b",
+    "05edd773d3f47eca",
+    "867c8d53966a015a",
+    "e94a3b93abb8e7c3",
+    "832281b4ee2ec898",
+    "add20b700b2acf93",
+    "39aad06ef0ae110b",
+    "a58274393a19798e",
+    "965492cb69c7c14b",
+    "04a126932211eae2",
+    "3a100033b9cdd122",
+    "c3e73c64c05dfd33",
+    "4015639eb6870b8b",
+    "2829b9c3fa6d3653",
+    "e8658fe0abfd635e",
+    "e94e93972a283f91",
+    "dc74a90634ee6bfc",
+    "49d3441f40d14bff",
+    "ae5055b3d66d915d",
+    "c7bbe9db16e4cd61",
+    "ee54d56d0c7e1556",
+    "798b9fe83ca41222",
+    "71e67cec36acc0e9",
+    "9505ca626f3975af",
+    "32076ed1209c3772",
+    "d43ec34773353206",
+    "67359aa7e1aa16fa",
+    "c01dedb4f3cfee56",
+    "f7ccb9c88a255cfa",
+    "faaafe19895bd65b",
+    "320c4da252552e2e",
+    "667e795ef8d67e78",
+    "13695fce27302c0d",
+    "9ca57031a87c770f",
+    "e96892a0e97d8367",
+    "155432cc6d31897d",
+    "2fc78b9b5f3e1cf7",
+    "98ed3e2fb559ae79",
+    "ea8051881e624813"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W258138",
+   "TF-RIO",
+   "TANK FARM RIO",
+   "WASTE CONNECTIONS",
+   "HOFL AUTOMATION - HEART OF FLORIDA",
+   "RIO",
+   "80",
+   "32",
+   "40",
+   "16",
+   "14",
+   "CSD483612",
+   "CP4836",
+   "25",
+   "package",
+   "ERC READY, QC FAIL",
+   "examples/Waste Connections/HOFL/Drawings/W258138 HOFL.xlsx",
+   "2026-11-09"
+  ]
+ ],
+ "workbook": {
+  "BOM": "dd21f0ecd282c9fc",
+  "Derived": "0b4470568c2bd889"
+ }
+}

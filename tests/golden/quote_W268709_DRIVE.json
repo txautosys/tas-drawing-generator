@@ -1,0 +1,56 @@
+{
+ "exit": 1,
+ "output": [
+  "DRIVE: 4 sheets -> examples/Dorfer/Rainmaker Drive Panel/Drawings/GEN-TAS-W268709-DRIVEPNL QUOTE.pdf",
+  "examples/Dorfer/Rainmaker Drive Panel/Drawings/DRIVE BOM.xlsx: 26 lines",
+  "DRIVE: quote NOT READY, 9 problems",
+  "  - LAYOUT VFD1 FRN030F1S-4U: 0.53 in clear above, the library asks 3.9",
+  "  - LAYOUT VFD1 FRN030F1S-4U: 0.51 in clear below, the library asks 3.9",
+  "  - LAYOUT VFD2 FRN030F1S-4U: 0.53 in clear above, the library asks 3.9",
+  "  - LAYOUT VFD2 FRN030F1S-4U: 0.51 in clear below, the library asks 3.9",
+  "  - LAYOUT VFD3 FRN0035G2S-4GU: 0.78 in clear above, the library asks 3.9",
+  "  - LAYOUT VFD3 FRN0035G2S-4GU: 2.11 in clear below, the library asks 3.9",
+  "  - LAYOUT VFD4 FRN0035G2S-4GU: 0.20 in clear right, the library asks 0.39",
+  "  - LAYOUT VFD4 FRN0035G2S-4GU: 0.78 in clear above, the library asks 3.9",
+  "  - LAYOUT VFD4 FRN0035G2S-4GU: 2.11 in clear below, the library asks 3.9"
+ ],
+ "packages": {
+  "GEN-TAS-W268709-DRIVEPNL QUOTE.pdf": {
+   "embedded": {
+    "balloon-map.json": "b1d501673e6040a1"
+   },
+   "pages": [
+    "aba897168dda1a5a",
+    "45b4a820ba546132",
+    "8009dda1aeece2d7",
+    "06306d534003f446"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W268709",
+   "DRIVE",
+   "DRIVE PANEL",
+   "DORFER",
+   "RAINMAKER V3",
+   "PLC",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "",
+   "SCE-60BFP42",
+   "11",
+   "quote",
+   "quote NOT READY",
+   "examples/Dorfer/Rainmaker Drive Panel/Drawings/W268709 Rainmaker.xlsx",
+   ""
+  ]
+ ],
+ "workbook": {
+  "BOM": "ab536d233caeb0a0",
+  "Derived": "4f53cda18c2baa0c"
+ }
+}

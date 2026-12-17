@@ -1,0 +1,85 @@
+{
+ "exit": 1,
+ "output": [
+  "PCC: no clear space for balloon(s) 32, 22, 23, 24 on the SUB sheet",
+  "PCC: 26 sheets -> examples/SPM/PCC/Drawings/GEN-TAS-W234546-PCC.pdf",
+  "examples/SPM/PCC/Drawings/PCC BOM.xlsx: 52 lines",
+  "PCC (GEN-TAS-W234546-PCC.pdf): ERC READY",
+  "PCC (GEN-TAS-W234546-PCC.pdf): QC FAIL, 14 errors, 0 warnings",
+  "  - ERROR DRW-022 SUB balloon 32 at (331, 89) is not level with its part, it is level with item 17",
+  "  - ERROR DRW-022 SUB balloon 22 at (395, 90) is not level with its part, the nearest part is item 38",
+  "  - ERROR DRW-022 SUB balloon 23 at (398, 98) is not level with its part, it is level with item 38",
+  "  - ERROR DRW-022 SUB balloon 24 at (399, 107) is not level with its part, it is level with item 17, 19, 32, 35, 38",
+  "  - ERROR DRW-025 TSDC stack INCOMING 120VAC is not a block of the SUB sheet",
+  "  - ERROR DRW-025 TSDC stack 24VDC DIST is not a block of the SUB sheet",
+  "  - ERROR DRW-025 SUB block TS:1 of the SUB sheet is not on the strip details",
+  "  - ERROR DRW-025 SUB block TS:CT of the SUB sheet is not on the strip details",
+  "  - ERROR DRW-025 SUB block TS:2 of the SUB sheet is not on the strip details",
+  "  - ERROR DRW-025 SUB block TS:PTS1 + TS:PTS2 of the SUB sheet is not on the strip details",
+  "  - ERROR DRW-025 SUB block TS:M1 + TS:M2 + TS:M3 + TS:M4 + TS:M5 + TS:M6 + TS:M7 + TS:M8 + TS:M9 + TS:M10 + TS:M11 + TS:M12 + TS:M13 + TS:M14 of the SUB sheet is not on the strip details",
+  "  - ERROR DRW-023 2000 breaker CB2 is drawn here but not on the strip details",
+  "  - ERROR DRW-024 TSDC 'CB1' at (116, 529) has a line through it",
+  "  - ERROR DRW-024 TSDC '30A' at (117, 534) has a line through it"
+ ],
+ "packages": {
+  "GEN-TAS-W234546-PCC.pdf": {
+   "embedded": {
+    "balloon-map.json": "ff0c49f3dc36e535"
+   },
+   "pages": [
+    "5b0f56b1e559b9f5",
+    "be462c215e37c8bd",
+    "eafdd3e3983ca813",
+    "a2207ed1b5b27fab",
+    "03d826a55eea863f",
+    "292cab27fffd8cb0",
+    "f314feeba4d77d3a",
+    "834279cf7210889c",
+    "af89b449f9000b78",
+    "45288295f54acd73",
+    "b3f567b9ab61c922",
+    "a37eedabc34f99c9",
+    "b7e6ae90f74cfce4",
+    "39e9abebec49bf14",
+    "e4c58c446b4da574",
+    "b0fd3ba533fcf816",
+    "ccdbcf1011f0ea49",
+    "ad9c6f18d6dafde2",
+    "0cc4331d7362554f",
+    "021f77a255aeae93",
+    "df84bb4155626eee",
+    "f594084b1206bfd4",
+    "0bb98436b20f1b97",
+    "4d26156936f31168",
+    "1c3d90422dc0d6e5",
+    "600a2af9f548a604"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W234546",
+   "PCC",
+   "PCC - POWER FEED, PLC AND MOTOR CONTROL PANEL",
+   "SPM OIL AND GAS",
+   "PRODUCTION TEST STAND",
+   "PLC",
+   "48",
+   "32",
+   "16",
+   "8",
+   "8",
+   "",
+   "A72P72",
+   "20",
+   "package",
+   "ERC READY, QC FAIL",
+   "examples/SPM/PCC/Drawings/W234546 SPM PCC.xlsx",
+   ""
+  ]
+ ],
+ "workbook": {
+  "BOM": "8674e8711979a261",
+  "Derived": "090bd4423adcc176"
+ }
+}

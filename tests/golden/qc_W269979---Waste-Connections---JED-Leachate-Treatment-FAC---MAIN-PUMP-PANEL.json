@@ -1,0 +1,1527 @@
+{
+ "exit": 1,
+ "output": {
+  "findings": [
+   {
+    "level": "error",
+    "message": "'11' and 'OF' in the sheet number touch (gap -4.4 pt)",
+    "sheet": "2000",
+    "standard": "DRW-015"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-1000 is numbered 11, it is sheet 10",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-2000 is numbered 12, it is sheet 11",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-2001 is numbered 13, it is sheet 12",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-4000 is numbered 14, it is sheet 13",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-4001 is numbered 15, it is sheet 14",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-4002 is numbered 16, it is sheet 15",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-4003 is numbered 17, it is sheet 16",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-4004 is numbered 18, it is sheet 17",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-4005 is numbered 19, it is sheet 18",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-4006 is numbered 20, it is sheet 19",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-4007 is numbered 21, it is sheet 20",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-4008 is numbered 22, it is sheet 21",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-4009 is numbered 23, it is sheet 22",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-5000 is numbered 24, it is sheet 25",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-5001 is numbered 25, it is sheet 26",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-5002 is numbered 26, it is sheet 27",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-5003 is numbered 27, it is sheet 28",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6000 is numbered 30, it is sheet 29",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6001 is numbered 31, it is sheet 30",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6002 is numbered 32, it is sheet 31",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6003 is numbered 33, it is sheet 32",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6004 is numbered 34, it is sheet 33",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6005 is numbered 35, it is sheet 34",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6006 is numbered 36, it is sheet 35",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6007 is numbered 37, it is sheet 36",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6008 is numbered 38, it is sheet 37",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6009 is numbered 39, it is sheet 38",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6010 is numbered 40, it is sheet 39",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6011 is numbered 41, it is sheet 40",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6012 is numbered 42, it is sheet 41",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6013 is numbered 43, it is sheet 42",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6014 is numbered 44, it is sheet 43",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6015 is numbered 45, it is sheet 44",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6016 is numbered 46, it is sheet 45",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-6017 is numbered 47, it is sheet 46",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-7000 is numbered 48, it is sheet 47",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-7001 is numbered 49, it is sheet 48",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-7002 is numbered 50, it is sheet 49",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-7003 is numbered 51, it is sheet 50",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-7004 is numbered 52, it is sheet 51",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-7005 is numbered 53, it is sheet 52",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-7006 is numbered 54, it is sheet 53",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-7007 is numbered 55, it is sheet 54",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-7008 is numbered 54, it is sheet 55",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W269979-PLCPNL-7009 is numbered 55, it is sheet 56",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "warning",
+    "message": "card in slot 22 has I/O sheets but no R0/S22 label on the rack",
+    "sheet": "RACK",
+    "standard": "DRW-005"
+   },
+   {
+    "level": "error",
+    "message": "balloon 11 at (753, 141) overlaps line work near (755, 145)",
+    "sheet": "SUB",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 7 at (753, 149) overlaps line work near (752, 145)",
+    "sheet": "SUB",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 14 at (368, 256) overlaps line work near (366, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 14 at (399, 255) overlaps line work near (397, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 14 at (430, 256) overlaps line work near (428, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 14 at (461, 256) overlaps line work near (460, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 14 at (493, 254) overlaps line work near (491, 248)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 15 at (556, 256) overlaps line work near (553, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 6 at (556, 245) overlaps line work near (558, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 15 at (587, 256) overlaps line work near (585, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 6 at (587, 245) overlaps line work near (589, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 16 at (619, 256) overlaps line work near (617, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 16 at (682, 256) overlaps line work near (681, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 16 at (713, 256) overlaps line work near (711, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 16 at (745, 256) overlaps line work near (743, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 16 at (776, 256) overlaps line work near (774, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 16 at (808, 256) overlaps line work near (805, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 16 at (870, 256) overlaps line work near (868, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 17 at (996, 256) overlaps line work near (993, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 17 at (901, 256) overlaps line work near (899, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (430, 245) overlaps line work near (432, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (462, 245) overlaps line work near (463, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (493, 243) overlaps line work near (495, 249)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (368, 245) overlaps line work near (370, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (399, 245) overlaps line work near (401, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (619, 245) overlaps line work near (621, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (682, 245) overlaps line work near (683, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (713, 245) overlaps line work near (716, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (745, 245) overlaps line work near (745, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (776, 245) overlaps line work near (778, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (808, 245) overlaps line work near (810, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (870, 245) overlaps line work near (872, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (901, 246) overlaps line work near (903, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (996, 245) overlaps line work near (998, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 17 at (1027, 256) overlaps line work near (1025, 250)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (1027, 245) overlaps line work near (1029, 251)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "tag spelled PSW1 (sheet SUB) and PWS1 (sheet 1000)",
+    "sheet": "",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag '24V DIST' is not written as a TS: tag",
+    "sheet": "1000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'TS:120VAC DIST' is not on the terminal strip details (TS:120VAC, TS:24VDC, TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17)",
+    "sheet": "1000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'TS:24V DIST' is not on the terminal strip details (TS:120VAC, TS:24VDC, TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17)",
+    "sheet": "2000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S1' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S1' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S2' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4002",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S2' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4003",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S3' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4004",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S3' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4005",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S4' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4006",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S4' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4007",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S5' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4008",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S5' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4009",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S6' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4010",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S6' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4011",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S7' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "5000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S7' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "5001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S8' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "5002",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S8' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "5003",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S9' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S9' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S10' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6002",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S10' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6003",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S11' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6004",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S11' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6005",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S12' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6006",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S12' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6007",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S13' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6008",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S13' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6009",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S14' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6010",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S14' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6011",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S15' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6012",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S15' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6013",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S16' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6014",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S16' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6015",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S17' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6016",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S17' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6017",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S18' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S18' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S19' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7002",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S19' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7003",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S20' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7004",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S20' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7005",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S21' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7006",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S21' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7007",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S22' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7008",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S22' is not on the terminal strip details (TS:R0S1-R0S6, TS:R0S18-R0S22, TS:R0S7-R0S8, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7009",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "'29.91\"' at (688, 343) has a line through it, near (691, 349)",
+    "sheet": "SUB",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'WIREWAY' at (591, 117) has a line through it, near (605, 117)",
+    "sheet": "SUB",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'55.99\"' at (814, 108) has a line through it, near (393, 110)",
+    "sheet": "SUB",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'FORTNET' and 'INCOMING' overprint at (212, 586)",
+    "sheet": "TSDC",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'FORTNET' and '120VAC' overprint at (212, 586)",
+    "sheet": "TSDC",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'AO0' overprint at (658, 128)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'Z' overprint at (658, 128)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'AO0' overprint at (664, 128)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'E' overprint at (664, 128)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'Z' overprint at (656, 108)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'E' overprint at (656, 108)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO0' and 'Z' overprint at (658, 128)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO0' and 'E' overprint at (658, 128)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'AO1' overprint at (658, 272)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'Z' overprint at (658, 272)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'AO1' overprint at (664, 272)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'E' overprint at (664, 272)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'Z' overprint at (656, 252)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'E' overprint at (656, 252)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO1' and 'Z' overprint at (658, 272)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO1' and 'E' overprint at (658, 272)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'AO2' overprint at (658, 416)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'Z' overprint at (658, 416)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'AO2' overprint at (664, 416)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'E' overprint at (664, 416)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'Z' overprint at (656, 396)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'E' overprint at (656, 396)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO2' and 'Z' overprint at (658, 416)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO2' and 'E' overprint at (658, 416)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'AO3' overprint at (658, 560)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'Z' overprint at (658, 560)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'AO3' overprint at (664, 560)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'E' overprint at (664, 560)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'Z' overprint at (656, 540)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'E' overprint at (656, 540)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO3' and 'Z' overprint at (658, 560)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO3' and 'E' overprint at (658, 560)",
+    "sheet": "7000",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'AO1' overprint at (658, 128)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'Z' overprint at (658, 128)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'AO1' overprint at (664, 128)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'E' overprint at (664, 128)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'Z' overprint at (656, 108)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'E' overprint at (656, 108)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO1' and 'Z' overprint at (658, 128)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO1' and 'E' overprint at (658, 128)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'AO5' overprint at (658, 272)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'Z' overprint at (658, 272)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'AO5' overprint at (664, 272)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'E' overprint at (664, 272)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'Z' overprint at (656, 252)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'E' overprint at (656, 252)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO5' and 'Z' overprint at (658, 272)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO5' and 'E' overprint at (658, 272)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'AO6' overprint at (658, 416)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'Z' overprint at (658, 416)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'AO6' overprint at (664, 416)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'E' overprint at (664, 416)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'Z' overprint at (656, 396)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'E' overprint at (656, 396)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO6' and 'Z' overprint at (658, 416)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO6' and 'E' overprint at (658, 416)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'AO7' overprint at (658, 560)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'Z' and 'Z' overprint at (658, 560)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'AO7' overprint at (664, 560)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'E' and 'E' overprint at (664, 560)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'Z' overprint at (656, 540)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'1/4A' and 'E' overprint at (656, 540)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO7' and 'Z' overprint at (658, 560)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'AO7' and 'E' overprint at (658, 560)",
+    "sheet": "7003",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "1000 line 11: wire 401121 belongs to sheet 4011 and has no from reference here",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200052 is 14AWG:BLU on 2000 and 18AWG:BLU on 5001: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200052A is 14AWG:WHT/BLU on 2000 and 18AWG:WHT/BLU on 5001: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200054 is 14AWG:BLU on 2000 and 18AWG:BLU on 5000, 5001: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200054A is 14AWG:WHT/BLU on 2000 and 18AWG:WHT/BLU on 5000, 5001: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200057 is 14AWG:BLU on 2000 and 18AWG:BLU on 5003: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200057A is 14AWG:WHT/BLU on 2000 and 18AWG:WHT/BLU on 5003: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200059 is 14AWG:BLU on 2000 and 18AWG:BLU on 5002, 5003: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200059A is 14AWG:WHT/BLU on 2000 and 18AWG:WHT/BLU on 5002, 5003: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "FU6032 appears on 5 wiring sheets",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "FU6033 appears on 5 wiring sheets",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "FU6034 appears on 5 wiring sheets",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "FU6035 appears on 5 wiring sheets",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "FU6036 appears on 5 wiring sheets",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "FU6037 appears on 5 wiring sheets",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "FU6038 appears on 5 wiring sheets",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "FU6039 appears on 5 wiring sheets",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU2035, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6040, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6041, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6042, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6043, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6044, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6045, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6046, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6047, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6048, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6049, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6050, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6051, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6052, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6053, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6054, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6055, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6056, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6057, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6058, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6059, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6060, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6061, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6062, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6063, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6064, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6065, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6066, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6067, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6068, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6069, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6070, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU6071, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC does not list FU2011, drawn on the wiring sheets",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "warning",
+    "message": "1000 line 12: wire 100010A is labelled away from line 10",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "warning",
+    "message": "1000 line 12: wire 100010 is labelled away from line 10",
+    "sheet": "",
+    "standard": "DRW-008"
+   }
+  ],
+  "package": "W269979 - Waste Connections - JED Leachate Treatment FAC - MAIN PUMP PANEL.pdf",
+  "prefix": "TAS-W269979-PLCPNL"
+ }
+}

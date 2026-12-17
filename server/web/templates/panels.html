@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Panels{% endblock %}
+{% block body %}
+<h1>Panels</h1>
+<p class="note">The panel record: one row per built panel, newest first.</p>
+<div class="scroll">
+<table>
+  <thead><tr>{% for n in names %}<th>{{ n }}</th>{% endfor %}</tr></thead>
+  <tbody>
+  {% for r in rows %}<tr>{% for v in r %}<td>{{ v }}</td>{% endfor %}</tr>
+  {% else %}<tr><td colspan="{{ names|length or 1 }}">No panel has been recorded.</td></tr>{% endfor %}
+  </tbody>
+</table>
+</div>
+{% endblock %}

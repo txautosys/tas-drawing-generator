@@ -1,0 +1,49 @@
+{
+ "exit": 0,
+ "output": [
+  "PCC: no clear space for balloon(s) 32, 22, 23, 24 on the SUB sheet",
+  "PCC: 5 sheets -> examples/SPM/PCC/Drawings/GEN-TAS-W234546-PCC QUOTE.pdf",
+  "examples/SPM/PCC/Drawings/PCC BOM.xlsx: 52 lines",
+  "PCC: quote READY"
+ ],
+ "packages": {
+  "GEN-TAS-W234546-PCC QUOTE.pdf": {
+   "embedded": {
+    "balloon-map.json": "1d0aec02c3746179"
+   },
+   "pages": [
+    "3489470e15e940e3",
+    "de25758120b1c08a",
+    "d185b67072283408",
+    "4d5e336af49f67d7",
+    "8e6ae605294efc82"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W234546",
+   "PCC",
+   "PCC - POWER FEED, PLC AND MOTOR CONTROL PANEL",
+   "SPM OIL AND GAS",
+   "PRODUCTION TEST STAND",
+   "PLC",
+   "48",
+   "32",
+   "16",
+   "8",
+   "8",
+   "",
+   "A72P72",
+   "20",
+   "quote",
+   "quote READY",
+   "examples/SPM/PCC/Drawings/W234546 SPM PCC.xlsx",
+   ""
+  ]
+ ],
+ "workbook": {
+  "BOM": "cd6dfe694e7d70f4",
+  "Derived": "4f53cda18c2baa0c"
+ }
+}

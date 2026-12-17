@@ -1,0 +1,55 @@
+# The app's services: the database, the web app, and the tests against it.
+#
+#   docker compose up -d db                      the database, on 127.0.0.1:55432 for work on this machine
+#   docker compose up -d --build app             the web app, on http://127.0.0.1:8600 (APP_PORT to change it)
+#   docker compose run --rm --build tests        every test on Linux, the library read from the database
+#
+# Settings, from the environment or a .env file beside this one (none is needed on a development PC):
+#   TITLE_FONT          the licensed Tahoma to mount            this Windows machine's
+#   POSTGRES_PASSWORD   the database's password                 tas-dev (set a real one on a server)
+#   DB_DATA             where the database keeps its files      a Docker volume (on a server: a folder that is backed up)
+#   APP_PORT            the web app's port on this machine      8600
+name: tas-panels
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: tas
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-tas-dev}
+      POSTGRES_DB: tas
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - ${DB_DATA:-db}:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tas -d tas"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  tests:
+    build: .
+    profiles: ["tests"]
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      TAS_TEST_DATABASE_URL: postgresql://tas:${POSTGRES_PASSWORD:-tas-dev}@db:5432/tas
+    volumes:
+      - ${TITLE_FONT:-C:/Windows/Fonts/tahoma.ttf}:/fonts/tahoma.ttf:ro
+
+  app:
+    build: .
+    command: uvicorn server.app:app --host 0.0.0.0 --port 8000
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      TAS_DATABASE_URL: postgresql://tas:${POSTGRES_PASSWORD:-tas-dev}@db:5432/tas
+    ports:
+      - "127.0.0.1:${APP_PORT:-8600}:8000"
+    volumes:
+      - ${TITLE_FONT:-C:/Windows/Fonts/tahoma.ttf}:/fonts/tahoma.ttf:ro
+
+volumes:
+  db:

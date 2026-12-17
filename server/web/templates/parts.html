@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Parts{% endblock %}
+{% block body %}
+<h1>Parts</h1>
+{% if not config.editable %}<p class="note">Parts are edited in Parts.xlsx and reloaded from it (Knowledge page).</p>{% endif %}
+<form class="filters" method="get" action="/parts">
+  <input type="search" name="q" value="{{ q }}" placeholder="Catalog, maker or description" aria-label="Search">
+  <select name="kind" aria-label="Kind">
+    <option value="">All kinds</option>
+    {% for k in kinds %}<option value="{{ k }}"{% if k == kind %} selected{% endif %}>{{ k }}</option>{% endfor %}
+  </select>
+  {% if attention %}<input type="hidden" name="attention" value="{{ attention }}">{% endif %}
+  <button type="submit">Search</button>
+  <a href="/parts">Clear</a>
+</form>
+<p class="chips">
+  {% for f in filters %}<a class="chip{% if f.active %} on{% endif %}" href="{{ f.url }}">{{ f.label }} <b>{{ f.count }}</b></a>{% endfor %}
+  <span class="total">Showing {{ parts|length }} of {{ total }} parts</span>
+</p>
+<div class="scroll">
+<table>
+  <thead><tr><th>Catalog</th><th>Mfg</th><th>Kind</th><th>Description</th><th>Mounting</th><th>Placement</th>
+    <th>Size (W x H in)</th><th>Footprint</th><th>Last used</th></tr></thead>
+  <tbody>
+  {% for p in parts %}
+  <tr>
+    <td><a href="/parts/{{ p.catalog|urlpath }}">{{ p.catalog }}</a></td>
+    <td>{{ p.mfg }}</td><td>{{ p.kind }}</td><td>{{ p.description }}</td><td>{{ p.mounting }}</td>
+    <td>{{ p.placement }}</td><td>{{ p.size }}</td>
+    <td>{% if not p.footprint %}<span class="flag">none</span>{% endif %}</td>
+    <td>{{ p.last_used }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="9">No part matches.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endblock %}

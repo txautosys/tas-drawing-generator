@@ -1,0 +1,30 @@
+{
+ "title": "Rainmaker Drive Panel Reorder",
+ "heading": "Rainmaker V3 Drive Panel, reorder with MEGA G2 drives",
+ "line": "SteelMation (Doerfer) · Rainmaker V3 · reorder of W268709 · the as-built 42 x 60 x 12 Saginaw · quote layout",
+ "rev": "rev 3, 19 Nov 2026",
+ "calls": [
+  "<b>No 48 H x 60 W x 12 D two-door wall-mount box is a catalog item.</b> Saginaw's own page for this line (Enviroline two-door wall-mount, 3-point) ends at 42 x 60 (the as-built's SCE-42EL6012WFALP) and 48 x 48 (SCE-48EL4812WFLP). Searches of Hoffman, Hammond and Wiegmann found the same two sizes and no 48 x 60. A 48 x 60 would be a modified-standard quote from Saginaw, with no published subpanel size to lay out on.",
+  "<b>It fits in the as-built's own box.</b> SCE-42EL6012WFALP with subpanel SCE-60BFP42 (55.94 W x 37.94 H), all four MEGA G2 drives at Fuji's clearance. The enclosure, its mounting to the skid and the subpanel do not change. What changes is the arrangement: the four drives stand side by side in one row, as Fuji's manual asks, and the main moves 11.5 in to the right.",
+  "<b>Clearance at each drive, against Fuji's 3.9 in above and below and 0.39 in each side</b> (MEGA G2 manual, Table 2.1-1). VFD1 (30HP): 7.2 in above, 4.0 below, 0.40 left, 1.30 right. VFD2 (30HP): 7.2 above, 4.0 below, 1.30 left, 0.42 right. VFD3 (20HP): 3.95 above, 3.96 below, 0.42 each side. VFD4 (20HP): 3.95 above, 3.96 below, 0.42 left, 0.40 right.",
+  "<b>Spare room.</b> Width is used up: the side gaps are at Fuji's minimum, with 0.9 in over in the gap between the 30HP drives. Fuji allows drives this close side by side only at 40 C or below. Height: 3.3 in over Fuji's figure above the 30HP drives. Rails: 10.7 of 61 in free.",
+  "<b>Why the as-built's two tiers do not carry over.</b> Fuji asks for a partition between a drive and one above it. Two tiers with 3.9 in on each side of the partition need 41.6 in of height, and the subpanel has 37.94. A 48 in high box would have held them.",
+  "<b>Your call: the door.</b> DISC1 and its door handle move 11.5 in right, still on the right door. A reorder cut to the first panel's door drawing would put the handle hole in the wrong place.",
+  "<b>Your call: where the feeder enters.</b> Laid out for bottom entry, up the 4X4 beside the main. The as-built sheets do not show the entry; their conduit notes rule out top entry outdoors.",
+  "<b>Depth.</b> The G2 drives are 7.68 in deep, 0.78 in shallower than the FRENIC-Eco 30HP drives in the same box today (8.46 in, Fuji's cross reference). The box's usable depth and the BDL36150's depth were not read.",
+  "<b>For Jose.</b> The arrangement is new, not from a TAS sheet. Motor terminals are on the bottom row, PDB2 is under DISC1 where it was beside it, the surge protector is on a short rail under PDB2, and the 1.5X2 ducts in the drive section are gone because no duct can stand inside the drives' clear space.",
+  "<b>Job number.</b> The sheets carry W268709 until the reorder has its own.",
+  "<b>If the drives become FRENIC-Ace.</b> From a distributor's copy of Fuji's sheet, not checked on Fuji's site: FRN0059E2S-4GB is 9.84 x 15.75 in, the same outline as the G2 30HP. FRN0037E2S-4GB is 8.66 x 10.63 in, 0.39 in taller than the G2 20HP, which would leave 3.57 in under VFD3 and VFD4 unless their duct and breaker rail move down 0.4 in."
+ ],
+ "changed": [
+  "<b>Thermostat moved up.</b> Rev 2 had it on the short rail at the bottom right with the surge protector. It is now on its own short rail in the top right corner, under the top 2X4 and beside the right 2X4, the corner the as-built has it in (there 9.28 in down, beside PDB2; now 4 in down). It is right of the 4X4, so no drive exhausts onto it. Nothing else moved and no drive clearance changed.",
+  "<b>Fan and grille.</b> As built, the exhaust grille is high on the left wall and the filter fan low on the right wall. Neither is on this layout or its BOM yet, as on the as-built example. The grille comes beside VFD1, which stands 0.40 in from the subpanel's left edge: its depth inside the wall has to be checked against that drive.",
+  "<b>Since rev 1, enclosure:</b> rev 1's 60 x 48 on legs (SCE-60EL4812LPPL) is out, because it will not go on the welded skid. The 48 x 60 wall-mount asked for in its place is not made, so this revision is laid out in the as-built's 42 x 60 wall-mount box and subpanel.",
+  "<b>Arrangement:</b> four drives in one row at the top left, branch breakers under the 20HP drives, 24 V and motor terminals on one bottom row, the main at the right behind the as-built's 4X4.",
+  "<b>30HP drives:</b> FRN0045G2S-4GU in place of FRN030F1S-4U. Same outline, 9.84 x 15.75 in (Fuji's Eco to MEGA G2 cross reference).",
+  "<b>20HP drives:</b> FRN0035G2S-4GU, which the as-built BOM already lists.",
+  "<b>Enclosure sheet:</b> drawn as plain outlines. There is no Saginaw drawing of SCE-42EL6012WFALP in the library yet.",
+  "<b>Drawn as boxes:</b> the drives, the main breaker and the surge protector have no maker drawing in the library yet."
+ ],
+ "files": "C:\\tas\\Tools\\Drawing Generator\\examples\\Dorfer\\Rainmaker Drive Panel Reorder\\Drawings"
+}

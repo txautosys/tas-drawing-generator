@@ -1,0 +1,71 @@
+{
+ "exit": 0,
+ "output": [
+  "WELL-PNL: 27 sheets -> examples/Exxon East TX/Well Panel/Drawings/GEN-TAS-W269211-WELLPNL.pdf",
+  "examples/Exxon East TX/Well Panel/Drawings/WELL-PNL BOM.xlsx: 27 lines",
+  "WELL-PNL (GEN-TAS-W269211-WELLPNL.pdf): ERC READY",
+  "WELL-PNL (GEN-TAS-W269211-WELLPNL.pdf): QC PASS, 0 errors, 0 warnings"
+ ],
+ "packages": {
+  "GEN-TAS-W269211-WELLPNL.pdf": {
+   "embedded": {
+    "balloon-map.json": "47f58f69f438000c"
+   },
+   "pages": [
+    "727feaaf8040f3b2",
+    "2937567fa882d0b6",
+    "fbf4068c98bda307",
+    "3c27486a63aa2ce2",
+    "907f2412b2e63eed",
+    "42b2816ceecd7426",
+    "7dfed37fe2c0351b",
+    "29da53ab52e6e007",
+    "3fb0982274bcb1c6",
+    "dbda6d1514c2c4b7",
+    "4def15433c4ff94e",
+    "d8f4196188ac4b42",
+    "0aadf24bf5c474a5",
+    "36666003a4641271",
+    "c7bbb2269efd9d65",
+    "cb540c8e5ba49748",
+    "354c93f9b79be881",
+    "2f33d1aade5b9b51",
+    "4747ea8bdb588583",
+    "163763e1e5486b8f",
+    "72d0486099742ca0",
+    "23dce63e8a03762f",
+    "beb7b803dc80736b",
+    "4a411692e078cbd8",
+    "3fdda87be2cc09b3",
+    "611e59d73b16bfaa",
+    "bc1a4e6302b6ed0b"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W269211",
+   "WELL-PNL",
+   "WELL PANEL",
+   "XTO ENERGY / EXXONMOBIL",
+   "EXXON EAST TX - WELL PANEL",
+   "PLC",
+   "28",
+   "20",
+   "20",
+   "4",
+   "8",
+   "SCE-36EL3010LPLG",
+   "SCE-36P30",
+   "14",
+   "package",
+   "ERC READY, QC PASS",
+   "examples/Exxon East TX/Well Panel/Drawings/W269211 Well Panel.xlsx",
+   ""
+  ]
+ ],
+ "workbook": {
+  "BOM": "e859af23ec56f56f",
+  "Derived": "e6bdd0b18dc7db93"
+ }
+}

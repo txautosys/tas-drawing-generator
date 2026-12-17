@@ -1,0 +1,543 @@
+{
+ "exit": 1,
+ "output": {
+  "findings": [
+   {
+    "level": "error",
+    "message": "'44' and 'OF' in the sheet number touch (gap -4.4 pt)",
+    "sheet": "7005",
+    "standard": "DRW-015"
+   },
+   {
+    "level": "error",
+    "message": "lists TAS-W258138-PLCPNL-4008, which is not a sheet of the package",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "lists TAS-W258138-PLCPNL-4009, which is not a sheet of the package",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "lists TAS-W258138-PLCPNL-4010, which is not a sheet of the package",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "lists TAS-W258138-PLCPNL-4011, which is not a sheet of the package",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "lists TAS-W258138-PLCPNL-6014, which is not a sheet of the package",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "lists TAS-W258138-PLCPNL-6015, which is not a sheet of the package",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "lists TAS-W258138-PLCPNL-6016, which is not a sheet of the package",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "lists TAS-W258138-PLCPNL-6017, which is not a sheet of the package",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-2001 is numbered 11, it is sheet 12",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-4000 is numbered 12, it is sheet 13",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-4001 is numbered 13, it is sheet 14",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-4002 is numbered 12, it is sheet 15",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-4003 is numbered 13, it is sheet 16",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-4004 is numbered 12, it is sheet 17",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-4005 is numbered 13, it is sheet 18",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-4006 is numbered 12, it is sheet 19",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-4007 is numbered 13, it is sheet 20",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-5000 is numbered 14, it is sheet 21",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-5001 is numbered 15, it is sheet 22",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-5002 is numbered 14, it is sheet 23",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-5003 is numbered 15, it is sheet 24",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6000 is numbered 16, it is sheet 25",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6001 is numbered 17, it is sheet 26",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6002 is numbered 16, it is sheet 27",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6003 is numbered 17, it is sheet 28",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6004 is numbered 16, it is sheet 29",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6005 is numbered 17, it is sheet 30",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6006 is numbered 16, it is sheet 31",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6007 is numbered 17, it is sheet 32",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6008 is numbered 16, it is sheet 33",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6009 is numbered 17, it is sheet 34",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6010 is numbered 16, it is sheet 35",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6011 is numbered 17, it is sheet 36",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6012 is numbered 16, it is sheet 37",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-6013 is numbered 17, it is sheet 38",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-7000 is numbered 18, it is sheet 39",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-7001 is numbered 19, it is sheet 40",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-7002 is numbered 18, it is sheet 41",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-7003 is numbered 19, it is sheet 42",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-7004 is numbered 18, it is sheet 43",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "TAS-W258138-PLCPNL-7005 is numbered 19, it is sheet 44",
+    "sheet": "TOC",
+    "standard": "DRW-018"
+   },
+   {
+    "level": "error",
+    "message": "5069-OF8: 5 on the I/O sheets, BOM quantity 3",
+    "sheet": "BOM",
+    "standard": "DRW-019"
+   },
+   {
+    "level": "error",
+    "message": "balloon 33 at (666, 130) overlaps line work near (668, 134)",
+    "sheet": "SUB",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 34 at (666, 137) overlaps line work near (665, 133)",
+    "sheet": "SUB",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "tag spelled PSW1 (sheet SUB) and PWS1 (sheet 1000)",
+    "sheet": "",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag '24V DIST' is not written as a TS: tag",
+    "sheet": "1000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'TS:120VAC DIST' is not on the terminal strip details (TS:120VAC, TS:24VDC, TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17)",
+    "sheet": "1000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'TS:24V DIST' is not on the terminal strip details (TS:120VAC, TS:24VDC, TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17)",
+    "sheet": "2000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S1' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S1' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S2' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4002",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S2' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4003",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S3' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4004",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S3' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4005",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S4' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4006",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S4' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "4007",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S5' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "5000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S5' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "5001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S6' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "5002",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S6' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "5003",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S7' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S7' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S8' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6002",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S8' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6003",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S9' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6004",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S9' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6005",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S10' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6006",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S10' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6007",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S11' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6008",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S11' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6009",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S12' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6010",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S12' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6011",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S13' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6012",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S13' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "6013",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S14' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S14' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S15' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7002",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S15' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7003",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S16' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7004",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S16' is not on the terminal strip details (TS:R0S1-R0S4, TS:R0S18-R0S20, TS:R0S5-R0S6, TS:R0S9-R0S17): an I/O sheet prints the strip's own tag",
+    "sheet": "7005",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "'32.41\"' at (595, 329) has a line through it, near (593, 335)",
+    "sheet": "SUB",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'FORTNET' and 'INCOMING' overprint at (95, 585)",
+    "sheet": "TSDC",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'FORTNET' and '120VAC' overprint at (95, 585)",
+    "sheet": "TSDC",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "1000 line 11: wire 401121 belongs to sheet 4011 and has no from reference here",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU2035, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC does not list FU2011, drawn on the wiring sheets",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "warning",
+    "message": "1000 line 12: wire 100010A is labelled away from line 10",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "warning",
+    "message": "1000 line 12: wire 100010 is labelled away from line 10",
+    "sheet": "",
+    "standard": "DRW-008"
+   }
+  ],
+  "package": "W258138 - Waste Connections - HOFL Automation Heart of Florida - MAIN PUMP PANEL.pdf",
+  "prefix": "TAS-W258138-PLCPNL"
+ }
+}

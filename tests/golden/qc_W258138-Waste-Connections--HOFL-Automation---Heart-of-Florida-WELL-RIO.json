@@ -1,0 +1,297 @@
+{
+ "exit": 1,
+ "output": {
+  "findings": [
+   {
+    "level": "error",
+    "message": "balloon 8 is not a BOM item",
+    "sheet": "RACK",
+    "standard": "DRW-019"
+   },
+   {
+    "level": "warning",
+    "message": "slot 1 ch 1 (WELL-RIO PANEL STATUS / WELL_RIO_24VDC_OK): no device drawn",
+    "sheet": "4000",
+    "standard": "DRW-012"
+   },
+   {
+    "level": "warning",
+    "message": "slot 1 ch 2 (WELL-RIO PANEL STATUS / WELL_RIO_DOOR_OPEN): no device drawn",
+    "sheet": "4000",
+    "standard": "DRW-012"
+   },
+   {
+    "level": "warning",
+    "message": "slot 1 ch 3 (SAMPLE WELL PUMP / P12_AUTO): no device drawn",
+    "sheet": "4000",
+    "standard": "DRW-012"
+   },
+   {
+    "level": "warning",
+    "message": "slot 1 ch 4 (SAMPLE WELL PUMP / P12_HAND): no device drawn",
+    "sheet": "4000",
+    "standard": "DRW-012"
+   },
+   {
+    "level": "warning",
+    "message": "slot 1 ch 5 (SAMPLE WELL PUMP / P12_FAULT): no device drawn",
+    "sheet": "4000",
+    "standard": "DRW-012"
+   },
+   {
+    "level": "warning",
+    "message": "slot 1 ch 6 (SAMPLE WELL PUMP / P12_RUN_IN): no device drawn",
+    "sheet": "4000",
+    "standard": "DRW-012"
+   },
+   {
+    "level": "warning",
+    "message": "slot 2 ch 0 (SAMPLE WELL PUMP / P12_RUN_OUT): no device drawn",
+    "sheet": "5000",
+    "standard": "DRW-012"
+   },
+   {
+    "level": "warning",
+    "message": "slot 3 ch 0 (MONITORING WELL LINE PRESSURE / PT_28): no device drawn",
+    "sheet": "6000",
+    "standard": "DRW-012"
+   },
+   {
+    "level": "warning",
+    "message": "slot 3 ch 1 (INJECTION WELL WELLHEAD PRESSURE 1 / PT_29): no device drawn",
+    "sheet": "6000",
+    "standard": "DRW-012"
+   },
+   {
+    "level": "warning",
+    "message": "slot 3 ch 2 (INJECTION WELL WELLHEAD PRESSURE 2 / PT_30): no device drawn",
+    "sheet": "6000",
+    "standard": "DRW-012"
+   },
+   {
+    "level": "warning",
+    "message": "slot 3 ch 3 (MONITORING WELL GAUGE 1 PRESSURE / PT_37): no device drawn",
+    "sheet": "6000",
+    "standard": "DRW-012"
+   },
+   {
+    "level": "error",
+    "message": "balloon 14 at (745, 143) overlaps line work near (745, 150)",
+    "sheet": "SUB",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 10 at (745, 157) overlaps line work near (743, 150)",
+    "sheet": "SUB",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 16 at (685, 110) overlaps line work near (682, 97)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 17 at (762, 111) overlaps line work near (759, 97)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 8 at (762, 84) overlaps line work near (764, 98)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 18 at (841, 110) overlaps line work near (839, 97)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (684, 84) overlaps line work near (688, 98)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 20 at (841, 84) overlaps line work near (841, 97)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "tag spelled PSW1 (sheet SUB) and PWS1 (sheet 1000)",
+    "sheet": "",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag '24V DIST' is not written as a TS: tag",
+    "sheet": "1000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'TS:120VAC DIST' is not on the terminal strip details (TS:120VAC, TS:24VDC, TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4)",
+    "sheet": "1000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'TS:24V DIST' is not on the terminal strip details (TS:120VAC, TS:24VDC, TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4)",
+    "sheet": "2000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S1' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "4000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S1' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "4001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S2' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "5000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S2' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "5001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S3' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "6000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S3' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "6001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "'FORTNET' and 'INCOMING' overprint at (120, 558)",
+    "sheet": "TSDC",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'FORTNET' and '120VAC' overprint at (120, 558)",
+    "sheet": "TSDC",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "wire 200022 is 14AWG:BLU on 2000 and 18AWG:BLU on 5001: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200022A is 14AWG:WHT/BLU on 2000 and 18AWG:WHT/BLU on 5001: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200024 is 14AWG:BLU on 2000 and 18AWG:BLU on 5000, 5001: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200024A is 14AWG:WHT/BLU on 2000 and 18AWG:WHT/BLU on 5000: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200029 is 14AWG:BLU on 2000 and 18AWG:BLU on 6000, 6001: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200029A is 14AWG:WHT/BLU on 2000 and 18AWG:WHT/BLU on 6001: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU2035, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU7000, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU7001, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU7002, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU7003, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU7004, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU7005, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU7006, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU7007, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC does not list FU2011, drawn on the wiring sheets",
+    "sheet": "",
+    "standard": "DRW-009"
+   }
+  ],
+  "package": "W258138 Waste Connections  HOFL Automation - Heart of Florida WELL RIO.pdf",
+  "prefix": "TAS-W258138-WELLRIO"
+ }
+}

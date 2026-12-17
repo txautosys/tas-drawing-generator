@@ -1,0 +1,61 @@
+{
+ "exit": 0,
+ "output": [
+  "WELL-RIO: 17 sheets -> examples/Waste Connections/HOFL/Drawings/GEN-W258138 Waste Connections  HOFL Automation - Heart of Florida WELL RIO.pdf",
+  "examples/Waste Connections/HOFL/Drawings/WELL-RIO BOM.xlsx: 32 lines",
+  "WELL-RIO (GEN-W258138 Waste Connections  HOFL Automation - Heart of Florida WELL RIO.pdf): ERC READY",
+  "WELL-RIO (GEN-W258138 Waste Connections  HOFL Automation - Heart of Florida WELL RIO.pdf): QC PASS, 0 errors, 0 warnings"
+ ],
+ "packages": {
+  "GEN-W258138 Waste Connections  HOFL Automation - Heart of Florida WELL RIO.pdf": {
+   "embedded": {
+    "balloon-map.json": "92c821339f92250e"
+   },
+   "pages": [
+    "108031ea2bdb694e",
+    "43b13e9e09aba13d",
+    "b4de8d06904ce170",
+    "7e3fb446c1413cbe",
+    "ee837f3a94eb6cba",
+    "ea3624487dee90dd",
+    "0f4f6e2ab4524ce4",
+    "9a308359e4db597e",
+    "3f6801d7af9daf3b",
+    "13d71eb8ea3e1143",
+    "91c53ae5fe7be5b5",
+    "a7bde29ff46fc6d9",
+    "da152627000c6ec1",
+    "7a4391d956b78c83",
+    "4321fc1770d9eae0",
+    "965ca422b4b45d24",
+    "7c3b4e9e631588eb"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W258138",
+   "WELL-RIO",
+   "WELL RIO",
+   "WASTE CONNECTIONS",
+   "HOFL AUTOMATION - HEART OF FLORIDA",
+   "RIO",
+   "16",
+   "16",
+   "8",
+   "0",
+   "3",
+   "CSD363012",
+   "CP3630",
+   "30",
+   "package",
+   "ERC READY, QC PASS",
+   "examples/Waste Connections/HOFL/Drawings/W258138 HOFL.xlsx",
+   "2026-11-09"
+  ]
+ ],
+ "workbook": {
+  "BOM": "9c118f1f4f66047e",
+  "Derived": "6b14eceeadc1dde1"
+ }
+}

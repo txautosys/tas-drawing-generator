@@ -1,0 +1,6 @@
+# Python 3.12 or later. pip install -r requirements.txt
+# Pinned: the golden tests compare drawings line for line, and PyMuPDF 2 has not been tried.
+PyMuPDF==1.27.2
+openpyxl==3.1.5
+ezdxf==1.4.5
+numpy==2.5.4

@@ -1,0 +1,49 @@
+{
+ "exit": 0,
+ "output": [
+  "JB1: no clear space for balloon(s) 5, 4 on the SUB sheet",
+  "JB1: 5 sheets -> examples/Junction Box Demo/Drawings/GEN-TAS-W000001-JB1 QUOTE.pdf",
+  "examples/Junction Box Demo/Drawings/JB1 BOM.xlsx: 10 lines",
+  "JB1: quote READY"
+ ],
+ "packages": {
+  "GEN-TAS-W000001-JB1 QUOTE.pdf": {
+   "embedded": {
+    "balloon-map.json": "df37243414240afb"
+   },
+   "pages": [
+    "4c2e523bf3b8e309",
+    "48de6f59e386c217",
+    "996ea6700eef4ca1",
+    "5eece91befcb0c3b",
+    "6a75199e2fd115c3"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W000001",
+   "JB1",
+   "FIELD JUNCTION BOX",
+   "TAS",
+   "DEMO PUMP STATION",
+   "PLC",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "CSD242410",
+   "CP2424",
+   "45",
+   "quote",
+   "quote READY",
+   "examples/Junction Box Demo/Drawings/W000001 Junction Box Demo.xlsx",
+   ""
+  ]
+ ],
+ "workbook": {
+  "BOM": "96bfa4584383e039",
+  "Derived": "4f53cda18c2baa0c"
+ }
+}

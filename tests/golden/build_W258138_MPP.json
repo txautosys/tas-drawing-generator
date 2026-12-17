@@ -1,0 +1,88 @@
+{
+ "exit": 0,
+ "output": [
+  "MPP: 44 sheets -> examples/Waste Connections/HOFL/Drawings/GEN-W258138 - Waste Connections - HOFL Automation Heart of Florida - MAIN PUMP PANEL.pdf",
+  "examples/Waste Connections/HOFL/Drawings/MPP BOM.xlsx: 34 lines",
+  "MPP (GEN-W258138 - Waste Connections - HOFL Automation Heart of Florida - MAIN PUMP PANEL.pdf): ERC READY",
+  "MPP (GEN-W258138 - Waste Connections - HOFL Automation Heart of Florida - MAIN PUMP PANEL.pdf): QC PASS, 0 errors, 0 warnings"
+ ],
+ "packages": {
+  "GEN-W258138 - Waste Connections - HOFL Automation Heart of Florida - MAIN PUMP PANEL.pdf": {
+   "embedded": {
+    "balloon-map.json": "3a236c4598a55ae3"
+   },
+   "pages": [
+    "96fca7a024201d43",
+    "e60376c2dcd05363",
+    "00a6dd91efb59858",
+    "acb4a09047fcd65b",
+    "d676d94f1a3b8800",
+    "f75b57f1e81e665f",
+    "d38fead97ad9a84f",
+    "b0b0daf365ea8815",
+    "45e8b4a80efa7d0a",
+    "0835457cb83127ae",
+    "5d218045fb305a6c",
+    "bd0145ddcaf1e9df",
+    "b7937522272b05c8",
+    "dce6d3c8fa506a36",
+    "7daca608384b67c5",
+    "da5f7fe836323351",
+    "a1dff959762d1c6b",
+    "6935b3ba424ecb5d",
+    "534d2abf570644f9",
+    "d76679c38b85b0e7",
+    "b906cbf890fd21ef",
+    "db4acad20f2bf6f9",
+    "839a8a4525acf163",
+    "b8f09cb76a737c06",
+    "29506d136dc4a6c2",
+    "05ee22e5936528ac",
+    "2eb807a5ca220a3e",
+    "de19e148de9b57a7",
+    "ece122d513c33d0c",
+    "2fd9bb3de7a42ecd",
+    "7ef4e0078366f43f",
+    "30a1c85c1231c47c",
+    "62a519352ac92a74",
+    "81b835fc7f203e2b",
+    "76eab25b2ce64b3d",
+    "5e0d5a506452a711",
+    "740ef2062f995751",
+    "5dcf43ac35d07b17",
+    "bb6b5040bb32248e",
+    "65f20f2bf4bc3d0b",
+    "f6f5852f77bff4b3",
+    "b11f4c36e9d9fbdb",
+    "6ada44322cdcd8aa",
+    "b6b2a08464197320"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W258138",
+   "MPP",
+   "MAIN PUMP PANEL",
+   "WASTE CONNECTIONS",
+   "HOFL AUTOMATION - HEART OF FLORIDA",
+   "PLC",
+   "64",
+   "32",
+   "56",
+   "24",
+   "16",
+   "CSD603612",
+   "CP6036",
+   "31",
+   "package",
+   "ERC READY, QC PASS",
+   "examples/Waste Connections/HOFL/Drawings/W258138 HOFL.xlsx",
+   "2026-11-09"
+  ]
+ ],
+ "workbook": {
+  "BOM": "97847ca091dac5b2",
+  "Derived": "025ddcc3f0c555b1"
+ }
+}

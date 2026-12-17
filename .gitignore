@@ -1,0 +1,28 @@
+# sample drawings stay out of the repo (the review notes on them are kept); the worked examples
+# in examples/ go in with their TAS packages, not our generated GEN- packages (rebuilt in seconds)
+Samples/*
+!Samples/notes/
+Jobs/
+*.pdf
+!generator/assets/**/*.pdf
+!examples/**/*.pdf
+examples/**/GEN-*.pdf
+
+# downloaded tools (LibreDWG 0.14, see GROUNDING)
+tools/
+
+__pycache__/
+~$*.xlsx
+
+# local environments
+.venv/
+.pytest_cache/
+
+# agent working copies
+.claude/worktrees/
+
+# TAS ACADE schematic symbol library (TAS_Symbols.zip from the Engineering SharePoint), kept local
+TAS_Symbols/
+
+# the BOM sheet build.py writes beside every workbook (bom_export.py); the two Rainmaker ones are kept as references
+examples/**/* BOM.xlsx

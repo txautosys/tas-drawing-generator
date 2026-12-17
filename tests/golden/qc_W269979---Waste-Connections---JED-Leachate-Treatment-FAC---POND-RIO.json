@@ -1,0 +1,189 @@
+{
+ "exit": 1,
+ "output": {
+  "findings": [
+   {
+    "level": "error",
+    "message": "balloon 40 is not a BOM item",
+    "sheet": "SUB",
+    "standard": "DRW-019"
+   },
+   {
+    "level": "error",
+    "message": "balloon 41 is not a BOM item",
+    "sheet": "SUB",
+    "standard": "DRW-019"
+   },
+   {
+    "level": "error",
+    "message": "balloon 2 at (833, 89) overlaps line work near (838, 83)",
+    "sheet": "SUB",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 7 at (490, 96) overlaps line work near (485, 83)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 13 at (679, 98) overlaps line work near (677, 84)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 16 at (679, 71) overlaps line work near (682, 85)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "balloon 8 at (487, 70) overlaps line work near (492, 83)",
+    "sheet": "RACK",
+    "standard": "DRW-022"
+   },
+   {
+    "level": "error",
+    "message": "tag spelled PSW1 (sheet SUB) and PWS1 (sheet 1000)",
+    "sheet": "",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag '24V DIST' is not written as a TS: tag",
+    "sheet": "1000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'TS:120VAC DIST' is not on the terminal strip details (TS:120VAC, TS:24VDC, TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4)",
+    "sheet": "1000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'TS:24V DIST' is not on the terminal strip details (TS:120VAC, TS:24VDC, TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4)",
+    "sheet": "2000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S1' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "4000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S1' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "4001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S2' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "5000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S2' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "5001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S3' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "6000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S3' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "6001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S4' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "7000",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "strip tag 'R0/S4' is not on the terminal strip details (TS:R0S1, TS:R0S2, TS:R0S3, TS:R0S4): an I/O sheet prints the strip's own tag",
+    "sheet": "7001",
+    "standard": "DRW-023"
+   },
+   {
+    "level": "error",
+    "message": "'FORTNET' and 'INCOMING' overprint at (120, 558)",
+    "sheet": "TSDC",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "'FORTNET' and '120VAC' overprint at (120, 558)",
+    "sheet": "TSDC",
+    "standard": "DRW-024"
+   },
+   {
+    "level": "error",
+    "message": "1000 line 11: wire 401121 belongs to sheet 4011 and has no from reference here",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200022 is 14AWG:BLU on 2000 and 18AWG:BLU on 5001: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200022A is 14AWG:WHT/BLU on 2000 and 18AWG:WHT/BLU on 5001: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200024 is 14AWG:BLU on 2000 and 18AWG:BLU on 5000, 5001: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "wire 200024A is 14AWG:WHT/BLU on 2000 and 18AWG:WHT/BLU on 5000: a carried wire keeps its gauge",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "error",
+    "message": "TSDC lists FU2035, which no wiring sheet draws",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "error",
+    "message": "TSDC does not list FU2011, drawn on the wiring sheets",
+    "sheet": "",
+    "standard": "DRW-009"
+   },
+   {
+    "level": "warning",
+    "message": "1000 line 12: wire 100010A is labelled away from line 10",
+    "sheet": "",
+    "standard": "DRW-008"
+   },
+   {
+    "level": "warning",
+    "message": "1000 line 12: wire 100010 is labelled away from line 10",
+    "sheet": "",
+    "standard": "DRW-008"
+   }
+  ],
+  "package": "W269979 - Waste Connections - JED Leachate Treatment FAC - POND RIO.pdf",
+  "prefix": "TAS-W269979-PONDRIO"
+ }
+}

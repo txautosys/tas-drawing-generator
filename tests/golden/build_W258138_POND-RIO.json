@@ -1,0 +1,65 @@
+{
+ "exit": 0,
+ "output": [
+  "POND-RIO: 21 sheets -> examples/Waste Connections/HOFL/Drawings/GEN-W258138 - Waste Connections - HOFL Automation Heart of Florida - POND RIO.pdf",
+  "examples/Waste Connections/HOFL/Drawings/POND-RIO BOM.xlsx: 31 lines",
+  "POND-RIO (GEN-W258138 - Waste Connections - HOFL Automation Heart of Florida - POND RIO.pdf): ERC READY",
+  "POND-RIO (GEN-W258138 - Waste Connections - HOFL Automation Heart of Florida - POND RIO.pdf): QC PASS, 0 errors, 0 warnings"
+ ],
+ "packages": {
+  "GEN-W258138 - Waste Connections - HOFL Automation Heart of Florida - POND RIO.pdf": {
+   "embedded": {
+    "balloon-map.json": "c478d443995d34d0"
+   },
+   "pages": [
+    "b1f776416cf97f0c",
+    "3e056c074b4142d7",
+    "b286ce5f5a544526",
+    "306b0c810dcabfa6",
+    "15b2155ad58a9c21",
+    "d04e3ab778c29207",
+    "2bbc8a78fc2bddac",
+    "a3b2c844511df482",
+    "aeca401b11c425c2",
+    "1da346cbcd75db6b",
+    "5f01ee795ac88e2f",
+    "9f88c8e04d77171f",
+    "a3d84630090e7fae",
+    "cb48d793e0d58cdd",
+    "f71488b92f9bd747",
+    "8f691f05495d9665",
+    "6a6024079bbb6b4f",
+    "d40314609af8514a",
+    "c50134107507bc21",
+    "f8a2a5ca45224887",
+    "337ba9b9e8207768"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W258138",
+   "POND-RIO",
+   "POND RIO",
+   "WASTE CONNECTIONS",
+   "HOFL AUTOMATION - HEART OF FLORIDA",
+   "RIO",
+   "32",
+   "16",
+   "8",
+   "8",
+   "5",
+   "CSD363012",
+   "CP3630",
+   "21",
+   "package",
+   "ERC READY, QC PASS",
+   "examples/Waste Connections/HOFL/Drawings/W258138 HOFL.xlsx",
+   "2026-11-09"
+  ]
+ ],
+ "workbook": {
+  "BOM": "5de2cfd42fd14285",
+  "Derived": "4d335608558e600a"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "exit": 1,
+ "output": [
+  "PSP: racks 0, 1: the power and I/O sheets draw one rack per panel today; build the quote package (--quote)"
+ ],
+ "packages": {},
+ "record": [
+  [
+   "W000002",
+   "PSP",
+   "PUMP STATION CONTROL PANEL",
+   "TAS",
+   "DEMO PUMP STATION",
+   "PLC",
+   "30",
+   "21",
+   "11",
+   "7",
+   "22",
+   "CSD483612",
+   "CP4836",
+   "53",
+   "quote",
+   "quote READY",
+   "examples/Nexicon Demo/Drawings/W000002 Nexicon Demo.xlsx",
+   ""
+  ]
+ ],
+ "workbook": {
+  "BOM": "7ba0c5c52c0ae9b4",
+  "Derived": "4f53cda18c2baa0c"
+ }
+}

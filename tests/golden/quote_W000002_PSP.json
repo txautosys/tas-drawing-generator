@@ -1,0 +1,49 @@
+{
+ "exit": 0,
+ "output": [
+  "PSP: 6 sheets -> examples/Nexicon Demo/Drawings/GEN-TAS-W000002-PSP QUOTE.pdf",
+  "examples/Nexicon Demo/Drawings/PSP BOM.xlsx: 27 lines",
+  "PSP: quote READY"
+ ],
+ "packages": {
+  "GEN-TAS-W000002-PSP QUOTE.pdf": {
+   "embedded": {
+    "balloon-map.json": "03ace5800cdaae84"
+   },
+   "pages": [
+    "35ccaa3ef4434f03",
+    "d50d5c011e2f92ef",
+    "99003566a9c2f770",
+    "73a07c3994ae515a",
+    "69fc3267bb606b69",
+    "2ac341e9e9b637ef"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W000002",
+   "PSP",
+   "PUMP STATION CONTROL PANEL",
+   "TAS",
+   "DEMO PUMP STATION",
+   "PLC",
+   "30",
+   "21",
+   "11",
+   "7",
+   "22",
+   "CSD483612",
+   "CP4836",
+   "54",
+   "quote",
+   "quote READY",
+   "examples/Nexicon Demo/Drawings/W000002 Nexicon Demo.xlsx",
+   ""
+  ]
+ ],
+ "workbook": {
+  "BOM": "7ba0c5c52c0ae9b4",
+  "Derived": "4f53cda18c2baa0c"
+ }
+}

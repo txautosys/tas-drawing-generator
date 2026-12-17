@@ -1,0 +1,50 @@
+{
+ "exit": 0,
+ "output": [
+  "DRIVE: 6 sheets -> examples/Dorfer/Rainmaker Drive Panel/Drawings/GEN-TAS-W268709-DRIVEPNL.pdf",
+  "examples/Dorfer/Rainmaker Drive Panel/Drawings/DRIVE BOM.xlsx: 26 lines",
+  "DRIVE (GEN-TAS-W268709-DRIVEPNL.pdf): ERC READY",
+  "DRIVE (GEN-TAS-W268709-DRIVEPNL.pdf): QC PASS, 0 errors, 0 warnings"
+ ],
+ "packages": {
+  "GEN-TAS-W268709-DRIVEPNL.pdf": {
+   "embedded": {
+    "balloon-map.json": "e0c36747f471929b"
+   },
+   "pages": [
+    "f15f3ef0f5cf0a9b",
+    "40c20136c018ea68",
+    "c28c3add1f875d69",
+    "7267b9709674a3c9",
+    "46ba2166bdc06b35",
+    "eadea5d74de485ed"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W268709",
+   "DRIVE",
+   "DRIVE PANEL",
+   "DORFER",
+   "RAINMAKER V3",
+   "PLC",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "",
+   "SCE-60BFP42",
+   "11",
+   "package",
+   "ERC READY, QC PASS",
+   "examples/Dorfer/Rainmaker Drive Panel/Drawings/W268709 Rainmaker.xlsx",
+   ""
+  ]
+ ],
+ "workbook": {
+  "BOM": "ab536d233caeb0a0",
+  "Derived": "4f53cda18c2baa0c"
+ }
+}

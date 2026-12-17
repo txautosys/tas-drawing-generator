@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block title %}{{ catalog }}{% endblock %}
+{% block body %}
+<p class="crumb"><a href="/parts">Parts</a></p>
+<h1>{{ catalog }}</h1>
+{% if not config.editable %}<p class="note">Parts are edited in Parts.xlsx and reloaded from it (Knowledge page).</p>{% endif %}
+{% if errors %}<p class="error">The part was not saved: {{ errors|length }} value{{ "s" if errors|length != 1 }} to correct.</p>{% endif %}
+
+<div class="cols">
+<section>
+  <h2>Columns</h2>
+  {% if config.editable %}<form method="post" action="/parts/{{ catalog|urlpath }}">{% endif %}
+  <table class="fields">
+    {% for f in fields %}
+    <tr>
+      <th><label for="f{{ loop.index }}">{{ f.name }}</label></th>
+      <td>
+        {% if f.editable %}
+          {% if f.long %}<textarea id="f{{ loop.index }}" name="{{ f.name }}" rows="2">{{ f.value }}</textarea>
+          {% else %}<input id="f{{ loop.index }}" name="{{ f.name }}" value="{{ f.value }}">{% endif %}
+          {% if f.error %}<div class="error">{{ f.error }}</div>{% endif %}
+        {% else %}{{ f.value }}{% endif %}
+      </td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% if config.editable %}<p><button type="submit">Save</button></p></form>{% endif %}
+</section>
+
+<section>
+  <h2>Footprint</h2>
+  {% if drawing %}
+  <img class="footprint" src="/parts/{{ catalog|urlpath }}/footprint.svg" alt="Front view of {{ catalog }}">
+  {% elif footprint %}<p class="flag">The drawing {{ footprint }} is not in the footprint folder.</p>
+  {% else %}<p class="flag">No footprint.</p>{% endif %}
+
+  <h2>Used in</h2>
+  {% if used %}<ul>{% for u in used %}<li>{{ u }}</li>{% endfor %}</ul>{% else %}<p>Not used in a recorded panel.</p>{% endif %}
+
+  <h2>Picks</h2>
+  {% if picks %}
+  <table><thead><tr><th>Need</th><th>Platform</th><th>Qty</th><th>Rule</th></tr></thead><tbody>
+    {% for r in picks %}<tr><td>{{ r["Need"] }}</td><td>{{ r["Platform"] }}</td><td>{{ r["Qty"] }}</td><td>{{ r["Rule"] }}</td></tr>{% endfor %}
+  </tbody></table>
+  {% else %}<p>No pick names this part.</p>{% endif %}
+
+  <h2>Requires</h2>
+  {% if requires %}
+  <table><thead><tr><th>Entry</th><th>Is</th><th>Catalog</th></tr></thead><tbody>
+    {% for r in requires %}<tr><td>{{ r.entry }}</td><td>{{ r.what }}</td>
+      <td>{% if r.catalog %}<a href="/parts/{{ r.catalog|urlpath }}">{{ r.catalog }}</a>{% else %}<span class="flag">unresolved</span>{% endif %}</td></tr>{% endfor %}
+  </tbody></table>
+  {% else %}<p>Requires nothing.</p>{% endif %}
+</section>
+</div>
+
+<section id="prices">
+  <h2>Prices</h2>
+  {% if prices %}
+  <table><thead><tr><th>Vendor</th><th>Price</th><th>Currency</th><th>Quoted on</th><th>Source</th><th>Note</th><th></th></tr></thead><tbody>
+    {% for p in prices %}
+    <tr><td>{{ p[1] }}</td><td class="num">{{ p[2] }}</td><td>{{ p[3] }}</td><td>{{ p[4] or "" }}</td><td>{{ p[5] or "" }}</td><td>{{ p[6] or "" }}</td>
+      <td><form method="post" action="/parts/{{ catalog|urlpath }}/prices/{{ p[0] }}/delete"><button type="submit">Remove</button></form></td></tr>
+    {% endfor %}
+  </tbody></table>
+  {% else %}<p>No price recorded.</p>{% endif %}
+
+  <h3>Add a price</h3>
+  {% if price_error %}<p class="error">{{ price_error }}</p>{% endif %}
+  <form class="price" method="post" action="/parts/{{ catalog|urlpath }}/prices">
+    <label>Vendor <input name="vendor" value="{{ price.vendor }}" required></label>
+    <label>Price <input name="price" value="{{ price.price }}" inputmode="decimal" required></label>
+    <label>Currency <input name="currency" value="{{ price.currency }}" size="4"></label>
+    <label>Quoted on <input type="date" name="quoted_on" value="{{ price.quoted_on }}"></label>
+    <label>Source <input name="source" value="{{ price.source }}"></label>
+    <label>Note <input name="note" value="{{ price.note }}"></label>
+    <button type="submit">Add</button>
+  </form>
+</section>
+{% endblock %}

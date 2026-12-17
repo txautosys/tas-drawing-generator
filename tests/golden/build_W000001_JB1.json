@@ -1,0 +1,56 @@
+{
+ "exit": 1,
+ "output": [
+  "JB1: no clear space for balloon(s) 5, 4 on the SUB sheet",
+  "JB1: 7 sheets -> examples/Junction Box Demo/Drawings/GEN-TAS-W000001-JB1.pdf",
+  "examples/Junction Box Demo/Drawings/JB1 BOM.xlsx: 10 lines",
+  "JB1 (GEN-TAS-W000001-JB1.pdf): ERC READY",
+  "JB1 (GEN-TAS-W000001-JB1.pdf): QC FAIL, 4 errors, 0 warnings",
+  "  - ERROR DRW-022 SUB balloon 4 at (576, 100) overlaps line work near (771, 104)",
+  "  - ERROR DRW-022 SUB balloon 10 at (432, 322) sits inside a part or duct outline near (412, 64)",
+  "  - ERROR DRW-022 SUB balloon 10 at (684, 188) sits inside a part or duct outline near (453, 168)",
+  "  - ERROR DRW-022 SUB balloon 5 at (569, 233) is not level with its part, it is level with item 1, 6"
+ ],
+ "packages": {
+  "GEN-TAS-W000001-JB1.pdf": {
+   "embedded": {
+    "balloon-map.json": "2971d30b508da7fa"
+   },
+   "pages": [
+    "5d1d410f2c1e6fea",
+    "9263801aa00cf091",
+    "e0f0daae49b05ccd",
+    "c06a9e4a2a2dcb21",
+    "dc201b3884329940",
+    "b0e56c4e2803d4b8",
+    "d137116c8d95c6ee"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W000001",
+   "JB1",
+   "FIELD JUNCTION BOX",
+   "TAS",
+   "DEMO PUMP STATION",
+   "PLC",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "CSD242410",
+   "CP2424",
+   "45",
+   "package",
+   "ERC READY, QC FAIL",
+   "examples/Junction Box Demo/Drawings/W000001 Junction Box Demo.xlsx",
+   ""
+  ]
+ ],
+ "workbook": {
+  "BOM": "c38a6f6b4c7d2e49",
+  "Derived": "4f53cda18c2baa0c"
+ }
+}

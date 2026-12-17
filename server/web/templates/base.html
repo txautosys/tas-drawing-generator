@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{% endblock %} - TAS Panels</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="bar">
+  <span class="brand">TAS Panels</span>
+  <nav>
+    <a href="/parts"{% if active == "parts" %} class="on"{% endif %}>Parts</a>
+    <a href="/panels"{% if active == "panels" %} class="on"{% endif %}>Panels</a>
+    <a href="/admin"{% if active == "admin" %} class="on"{% endif %}>Knowledge</a>
+  </nav>
+  <span class="user">{{ user }}</span>
+</header>
+<main>
+{% block body %}{% endblock %}
+</main>
+</body>
+</html>

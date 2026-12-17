@@ -1,0 +1,14 @@
+{
+ "recorded": "2026-11-18T08:47",
+ "package": {
+  "pages": [
+   "aba897168dda1a5a",
+   "45b4a820ba546132",
+   "8009dda1aeece2d7",
+   "2f0e0cc77f50c7ca"
+  ],
+  "embedded": {
+   "balloon-map.json": "468f4eb46d1c5c8d"
+  }
+ }
+}

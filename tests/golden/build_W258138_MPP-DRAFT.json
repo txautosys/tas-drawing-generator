@@ -1,0 +1,92 @@
+{
+ "exit": 0,
+ "output": [
+  "MPP-DRAFT: 48 sheets -> examples/Waste Connections/HOFL/Drawings/GEN-W258138 - Waste Connections - HOFL Automation Heart of Florida - MAIN PUMP PANEL DRAFT.pdf",
+  "examples/Waste Connections/HOFL/Drawings/MPP-DRAFT BOM.xlsx: 35 lines",
+  "MPP-DRAFT (GEN-W258138 - Waste Connections - HOFL Automation Heart of Florida - MAIN PUMP PANEL DRAFT.pdf): ERC READY",
+  "MPP-DRAFT (GEN-W258138 - Waste Connections - HOFL Automation Heart of Florida - MAIN PUMP PANEL DRAFT.pdf): QC PASS, 0 errors, 0 warnings"
+ ],
+ "packages": {
+  "GEN-W258138 - Waste Connections - HOFL Automation Heart of Florida - MAIN PUMP PANEL DRAFT.pdf": {
+   "embedded": {
+    "balloon-map.json": "a6977e138be16bae"
+   },
+   "pages": [
+    "e7a7050f16d1ed71",
+    "19e5bd2f7c1a44fb",
+    "3f5ce20adae070e1",
+    "505d6398cbfeb2b6",
+    "5436ebcfd46adb9b",
+    "f6b103dfb244beb1",
+    "eb81f4785553e44b",
+    "b2263988b2d2bc94",
+    "b7b9bd4b7c81ea0e",
+    "d8786bbecad7f27e",
+    "29b62116ebe34a52",
+    "4777921d5138694d",
+    "2d2589c45e3d807a",
+    "74fab604a780f492",
+    "893cc1261cd57222",
+    "afb8ead3abb52aba",
+    "d8504cc69d6dc4ec",
+    "493b79efa970bf18",
+    "31ecfe6f8e5664f1",
+    "afed260fc5f39dd4",
+    "512ff48281358515",
+    "62943de2a0e2584a",
+    "94d6bd988fd03d35",
+    "ff4e53dd6cc917a5",
+    "2ff7490cf2f774f2",
+    "a3af352fc25fbcc1",
+    "b1482827acea1a83",
+    "0898cd51c5069576",
+    "af49be15445bdd14",
+    "801717264857659c",
+    "ce7c562cbb02b75a",
+    "3a6f4c3639fb6cf4",
+    "c6aa99b01e64ceb5",
+    "7391bf175e598c7f",
+    "f92d81f5a237b4b6",
+    "64626f65c6fefb32",
+    "c7cbdc5b34a06dcc",
+    "a25eaa12ebb155a0",
+    "d759336d8d313017",
+    "a09f419212a63d39",
+    "89d9605d148de4c4",
+    "0705457f3393c3cc",
+    "cb423f7429bf1421",
+    "a363898b408a5048",
+    "ae3aab6e47166155",
+    "5e197c8391f5ecad",
+    "c20957c4a1e69bfb",
+    "fc36668d013d194f"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W258138",
+   "MPP-DRAFT",
+   "MAIN PUMP PANEL DRAFT",
+   "WASTE CONNECTIONS",
+   "HOFL AUTOMATION - HEART OF FLORIDA",
+   "PLC",
+   "64",
+   "32",
+   "72",
+   "24",
+   "18",
+   "CSD603612",
+   "CP6036",
+   "25",
+   "package",
+   "ERC READY, QC PASS",
+   "examples/Waste Connections/HOFL/Drawings/W258138 HOFL.xlsx",
+   "2026-11-09"
+  ]
+ ],
+ "workbook": {
+  "BOM": "549b2e9c698e3442",
+  "Derived": "42cc47f45ecffadb"
+ }
+}

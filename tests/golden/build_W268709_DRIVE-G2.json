@@ -1,0 +1,51 @@
+{
+ "exit": 0,
+ "output": [
+  "DRIVE-G2: 7 sheets -> examples/Dorfer/Rainmaker Drive Panel Reorder/Drawings/GEN-TAS-W268709-DRIVEPNLG2.pdf",
+  "examples/Dorfer/Rainmaker Drive Panel Reorder/Drawings/DRIVE-G2 BOM.xlsx: 27 lines",
+  "DRIVE-G2 (GEN-TAS-W268709-DRIVEPNLG2.pdf): ERC READY",
+  "DRIVE-G2 (GEN-TAS-W268709-DRIVEPNLG2.pdf): QC PASS, 0 errors, 0 warnings"
+ ],
+ "packages": {
+  "GEN-TAS-W268709-DRIVEPNLG2.pdf": {
+   "embedded": {
+    "balloon-map.json": "dead1ccc6414a9d1"
+   },
+   "pages": [
+    "3f4acdbc8571e51c",
+    "243b8cca2e541d03",
+    "1cb115ed1c081a45",
+    "68c8dadec60aeab9",
+    "45dd8b2c8444f30d",
+    "697ec23e1cef90b3",
+    "b9548ec2b40bf821"
+   ]
+  }
+ },
+ "record": [
+  [
+   "W268709",
+   "DRIVE-G2",
+   "DRIVE PANEL G2 REORDER",
+   "DORFER",
+   "RAINMAKER V3",
+   "PLC",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "SCE-42EL6012WFALP",
+   "SCE-60BFP42",
+   "17",
+   "package",
+   "ERC READY, QC PASS",
+   "examples/Dorfer/Rainmaker Drive Panel Reorder/Drawings/W268709 Rainmaker Reorder.xlsx",
+   ""
+  ]
+ ],
+ "workbook": {
+  "BOM": "8234f813c7d6f04d",
+  "Derived": "4f53cda18c2baa0c"
+ }
+}
